@@ -1,0 +1,11 @@
+Customer Retention & Churn Analysis Report
+
+Key Findings:
+1. Month-to-month customers have higher churn.
+2. Customers with short tenure are more likely to churn.
+3. High support ticket counts correlate with churn.
+
+Recommendations:
+- Improve onboarding
+- Offer annual subscription discounts
+- Enhance customer support
